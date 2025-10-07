@@ -158,8 +158,8 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
 ## 👥 Équipe
 
-- **Développeur principal** : [Votre nom]
-- **Design UI/UX** : [Nom du designer]
+- **Développeur principal** : Moussa THIOR
+- **Design UI/UX** : Moussa THIOR
 
 ## 🔮 Roadmap
 
@@ -175,8 +175,8 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 ## 📞 Support
 
 Pour toute question ou problème :
-- Ouvrez une [issue](https://github.com/votre-username/lima_dioxe/issues)
-- Contactez-nous à : support@limadioxe.com
+- Ouvrez une [issue](https://github.com/LordPhenixDeNetra/LimaDioxeMobile/issues)
+- Contactez-nous à : netradevlpdn@gmail.com
 
 ---
 
